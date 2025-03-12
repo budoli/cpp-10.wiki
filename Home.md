@@ -1,4 +1,4 @@
-Welcome to the cpp-10 wiki!
+Cpp 10조 조민기/신재윤/장지현
 
 * **[[1주차 : c cpp의 차이]]**
 * **[[2주차 : OOP]]**
