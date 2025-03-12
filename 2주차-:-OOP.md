@@ -1,4 +1,4 @@
-### 객체지향 프로그래밍 요약
+# 객체지향 프로그래밍
 
 객체지향 프로그래밍(OOP)은 **확장성과 재사용성이 뛰어난** 프로그램을 만들기 위한 패러다임입니다. 객체지향 프로그래밍은 사고방식이며 방법론이기 때문에, 객체지향 언어를 사용하지 않더라도 객체지향 프로그래밍을 할 수 있습니다. 하지만, 객체지향 언어를 사용하면 이를 더 쉽게 구현할 수 있습니다.
 
@@ -56,6 +56,10 @@ class Car {
 ---
 
 ### 3. **Abstraction (추상화)**
+
+
+![abstraction1](https://github.com/user-attachments/assets/9c400095-348b-4bf7-b7a3-9f096a3db370)
+> https://medium.com/lets-do-it-pl/what-is-abstraction-what-are-the-differences-between-abstract-classes-and-interfaces-383dc9347282
 
 추상화는 객체의 **핵심적인 기능과 특성만을 강조**하고 불필요한 세부 사항을 숨기는 과정입니다.
 
